@@ -1,0 +1,7 @@
+Capture requested in Unity Play Mode
+UTC: 2026-12-09T08:50:59.9029341Z
+Editor: 6000.6.12f1
+Graphics: Direct3D11
+Scene: Assets/Preparation/KenneyURPSample.unity
+Frame: 3515
+Image: urp-playmode.png

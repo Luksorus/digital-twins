@@ -1,0 +1,20 @@
+{
+    "utc": "2026-12-09T09:20:14.4624710Z",
+    "unity": "6000.6.12f1",
+    "graphics": "Direct3D11",
+    "scene": "Assets/Scenes/VirtualCity.unity",
+    "blocks": 25,
+    "roadProbes": 2448,
+    "missingRoadHits": 0,
+    "runtimeErrors": 0,
+    "walkDistance": 19.999996185302734,
+    "wallRemainingDistance": 0.3599996566772461,
+    "benchRemainingDistance": 0.3599996566772461,
+    "characterHeight": 1.7999999523162842,
+    "eyeHeight": 1.649999976158142,
+    "walkingPassed": true,
+    "wallCollisionPassed": true,
+    "benchCollisionPassed": true,
+    "roadContinuityPassed": true,
+    "errors": []
+}

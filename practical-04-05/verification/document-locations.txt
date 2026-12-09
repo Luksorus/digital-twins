@@ -1,0 +1,8 @@
+Document location check (2026-12-09)
+Repository root: D:\Unity projects\digital-twins
+PROJECT_CONTEXT.md: physical file exists; git status ??
+practical-04-05/REQUIREMENTS.md: physical file exists; git status ??
+practical-04-05/ASSETS.md: physical file exists; git status ??
+practical-04-05/CITY_PLAN.md: physical file exists; git status ??
+No document is ignored by git check-ignore.
+.codex/visualizations/.../preparation contained staging copies. Their SHA-256 values matched the repository documents at the beginning of the check. Repository copies are authoritative; they have since been updated with actual results.

@@ -27,3 +27,7 @@
 Thumbs.db
 __pycache__/
 *.pyc
+# Unity 6 generated solution files
+*.slnx
+# Local Unity editor integration
+/VirtualCity/.vscode/

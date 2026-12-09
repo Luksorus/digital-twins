@@ -1,0 +1,29 @@
+Unity asset preparation verification
+UTC: 2026-12-09T08:46:58.3305230Z
+Editor: 6000.6.12f1
+Graphics: Direct3D12 / Intel(R) Iris(R) Xe Graphics
+Render pipeline: PC_RPAsset / UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset
+Imported FBX: 542
+Material remaps assigned this run: 0
+Renderer material check: PASS (555 renderers)
+Roads original bounds: (1.0000, 0.0200, 1.0000)
+Roads display scale factor: 7,0000 (sample display only)
+Suburban original bounds: (1.3000, 0.8335, 1.0281)
+Suburban display scale factor: 5,9985 (sample display only)
+Commercial original bounds: (0.8836, 1.2930, 0.9400)
+Commercial display scale factor: 5,4138 (sample display only)
+Industrial original bounds: (2.0836, 1.4700, 1.2420)
+Industrial display scale factor: 3,4014 (sample display only)
+Nature original bounds: (0.6406, 1.2262, 0.7396)
+Nature display scale factor: 4,0775 (sample display only)
+Scene saved: Assets/Preparation/KenneyURPSample.unity
+Rendered image: 1600x1000, urp-sample-render.png
+Magenta candidate pixels: 0 / 1600000
+Pixel scan is supplemental; visual inspection must be recorded separately.
+Automated import/material-reference checks: PASS
+City layout, collisions and gameplay: NOT TESTED (outside this preparation task)
+
+Visual review, 2026-12-09:
+Batch Direct3D12 image: NOT ACCEPTED (gray); synchronous compilation retry did not resolve it.
+GUI Direct3D11 Game and Play Mode: PASS for the five displayed samples; urp-playmode.png was opened and visually inspected.
+All 542 models were NOT individually visually reviewed. See ../CHECK_RESULTS.md.

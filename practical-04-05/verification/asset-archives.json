@@ -1,0 +1,62 @@
+[
+  {
+    "Pack": "Roads",
+    "Version": "2.2",
+    "Source": "https://kenney.nl/assets/city-kit-roads",
+    "Archive": "kenney_city-kit-roads.zip",
+    "ArchiveSHA256": "374A4552115CBD11B4EC5C930EE31A533562DC78A09AF249A655D03F7EA3B959",
+    "FBXCount": 95,
+    "License": "CC0 1.0",
+    "LicenseFile": "Assets/ThirdParty/Kenney/Roads/License.txt",
+    "DownloadMethod": "Browser: Download -> Continue without donating",
+    "CheckedDate": "2026-12-09"
+  },
+  {
+    "Pack": "Suburban",
+    "Version": "2.0",
+    "Source": "https://kenney.nl/assets/city-kit-suburban",
+    "Archive": "kenney_city-kit-suburban_20.zip",
+    "ArchiveSHA256": "5869C35CF30B1C87BDB2D197B6D325EEBADD2EF08EA27F04797E8E08D77A9A39",
+    "FBXCount": 40,
+    "License": "CC0 1.0",
+    "LicenseFile": "Assets/ThirdParty/Kenney/Suburban/License.txt",
+    "DownloadMethod": "Browser: Download -> Continue without donating",
+    "CheckedDate": "2026-12-09"
+  },
+  {
+    "Pack": "Commercial",
+    "Version": "2.1",
+    "Source": "https://kenney.nl/assets/city-kit-commercial",
+    "Archive": "kenney_city-kit-commercial_2.1.zip",
+    "ArchiveSHA256": "F8B09B081C2BB88BCC126E2DEC1CB40FD0DAD7E7E591B6C26AAEFE96FB35276B",
+    "FBXCount": 41,
+    "License": "CC0 1.0",
+    "LicenseFile": "Assets/ThirdParty/Kenney/Commercial/License.txt",
+    "DownloadMethod": "Browser: Download -> Continue without donating",
+    "CheckedDate": "2026-12-09"
+  },
+  {
+    "Pack": "Industrial",
+    "Version": "2.0",
+    "Source": "https://kenney.nl/assets/city-kit-industrial",
+    "Archive": "kenney_city-kit-industrial_2.0.zip",
+    "ArchiveSHA256": "5B381164E5760F3830A2DBEE43B972DEEE38B2A695D091B56E238AB2910C96D2",
+    "FBXCount": 37,
+    "License": "CC0 1.0",
+    "LicenseFile": "Assets/ThirdParty/Kenney/Industrial/License.txt",
+    "DownloadMethod": "Browser: Download -> Continue without donating",
+    "CheckedDate": "2026-12-09"
+  },
+  {
+    "Pack": "Nature",
+    "Version": "2.1",
+    "Source": "https://kenney.nl/assets/nature-kit",
+    "Archive": "kenney_nature-kit.zip",
+    "ArchiveSHA256": "FA7974A0D342BFE63C38664BA9F8EC1A4AAB8EA25F099BDC56870E33588C4D9D",
+    "FBXCount": 329,
+    "License": "CC0 1.0",
+    "LicenseFile": "Assets/ThirdParty/Kenney/Nature/License.txt",
+    "DownloadMethod": "Browser: Download -> Continue without donating",
+    "CheckedDate": "2026-12-09"
+  }
+]

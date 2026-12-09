@@ -1,0 +1,11 @@
+Static city scene build (not a gameplay test)
+UTC: 2026-12-09T09:19:44.8623335Z
+Unity: 6000.6.12f1
+Scene saved: Assets/Scenes/VirtualCity.unity
+Blocks: 25; buildings: 106; trees: 140
+Road tiles: 600; zebra crossing tiles: 120
+Colliders: 1568
+Building nominal model scale: 12; parcel footprint caps applied where necessary.
+Road tile footprint: 10x10m. Quarter pitch: 100m. Character: 1.8m; eye: 1.65m.
+All placements, geometry, material references and colliders are serialized in the scene.
+Gameplay verification: pending Play Mode run.
